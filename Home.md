@@ -1,4 +1,6 @@
-Search Engine for ics.uci.edu domain.</br>
+Search Engine for ics.uci.edu domain.
+
+
 **Tech stack**
 * Java
 * crawler4j
